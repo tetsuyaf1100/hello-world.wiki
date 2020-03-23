@@ -23,8 +23,15 @@ services:
 ### Jenkinsディレクトリ権限変更
 ```
 $ sudo su
-$ cd /var/www
-$ chown -R 1000:1000 jenkins
+# cd /var/www
+# chown -R 1000:1000 jenkins
 ```
 
-### Jenkins起動 
+### Jenkins起動
+```
+$ docker-compose up -d
+$ docker-compose ps
+ Name                Command               State                 Ports
+------------------------------------------------------------------------------------
+jenkins   /bin/tini -- /usr/local/bi ...   Up      50000/tcp, 0.0.0.0:8080->8080/tcp
+```
