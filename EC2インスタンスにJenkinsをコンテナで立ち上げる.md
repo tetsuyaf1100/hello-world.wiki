@@ -1,0 +1,30 @@
+### 前提条件
+docker
+docker-compose
+
+### docker-compose.yml 作成
+docker-compose.yml  
+```
+version: '3.5'
+
+services:
+  jenkins:
+    image: jenkins:latest
+    container_name: jenkins
+    restart: always
+    ports:
+      - 3001:8080
+    environment:
+      JENKINS_OPTS: '--prefix=/jenkins'
+    volumes:
+      - /var/www/jenkins/home:/var/jenkins_home
+```
+
+### Jenkinsディレクトリ権限変更
+```
+$ sudo su
+$ cd /var/www
+$ chown -R 1000:1000 jenkins
+```
+
+### Jenkins起動 
