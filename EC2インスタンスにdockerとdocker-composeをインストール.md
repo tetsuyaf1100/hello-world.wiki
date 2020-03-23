@@ -1,6 +1,6 @@
 ### 前提条件
-Amazon Linux AMI (EC2) 
-ec2-user
+Amazon Linux AMI (EC2)   
+ec2-user  
 
 ### パッケージを最新にする
 ```
