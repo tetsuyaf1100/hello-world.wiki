@@ -4,21 +4,26 @@ ec2-user
 
 ### パッケージを最新にする
 ```
-sudo yum update -y
+$ sudo yum update -y
 ```
 
 ### dockerをインストール
 ```
-sudo yum install -y
+$ sudo yum install -y docker
 ```
 
 ### dockerサービス起動
 ```
-sudo systemctl start docker
-sudo systemctl status docker
+$ sudo systemctl start docker
+$ sudo systemctl status docker
 ```
 
 ### docker-compose インストール
-
+```
+$ sudo su
+$ curl -L --fail https://github.com/docker/compose/releases/download/1.22.0/run.sh > /usr/local/bin/docker-compose
+$ chmod +x /usr/local/bin/docker-compose
+$ exit
+```
 
 
