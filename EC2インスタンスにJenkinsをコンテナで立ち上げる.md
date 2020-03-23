@@ -21,6 +21,8 @@ services:
 ```
 
 ### Jenkinsディレクトリ権限変更
+jenkinsユーザでないと、コンテナが立ち上がらず、エラーとなる。  
+コンテナ内のjenkinsユーザ1000:1000に権限変更する。
 ```
 $ sudo su
 # cd /var/www
