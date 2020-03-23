@@ -37,7 +37,7 @@ services:
       - ./mattermost-logs:/mm/mattermost/logs
       - ./mattermost-data:/mm/mattermost/mattermost-data
     ports:
-      - "62080:8065"
+      - "8065:8065"
 ```
 
 
