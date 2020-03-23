@@ -35,3 +35,19 @@ $ docker-compose ps
 ------------------------------------------------------------------------------------
 jenkins   /bin/tini -- /usr/local/bi ...   Up      50000/tcp, 0.0.0.0:8080->8080/tcp
 ```
+
+
+### Jenkins update
+jenkins.war をダウンロードし、配置すればアップデートする。  
+
+```
+$ docker-compose exec -u root jenkins bash
+
+  (コンテナで実行)
+  $ cd /usr/share/jenkins/
+  $ wget http://mirrors.jenkins-ci.org/war/latest/jenkins.war
+  $ exit
+
+$ docker-compose stop && docker-compose start
+```
+
