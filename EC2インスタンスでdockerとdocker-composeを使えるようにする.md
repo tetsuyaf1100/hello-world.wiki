@@ -20,19 +20,17 @@ $ sudo systemctl status docker
 
 ### ec2-user を docker グループに追加
 ```
-$ sudo su
-# grep -i docker /etc/group
-# gpasswd -a ec2-user docker
-# grep -i docker /etc/grout
-# exit
+$ sudo gpasswd -a ec2-user docker
+$ grep -i docker /etc/group
+$ exit
 ```
 
 ### docker-compose インストール
 ```
 $ sudo su
-$ curl -L --fail https://github.com/docker/compose/releases/download/1.22.0/run.sh > /usr/local/bin/docker-compose
-$ chmod +x /usr/local/bin/docker-compose
-$ exit
+# curl -L --fail https://github.com/docker/compose/releases/download/1.22.0/run.sh > /usr/local/bin/docker-compose
+# chmod +x /usr/local/bin/docker-compose
+# exit
 
 ## /usr/local/bin をPATHに追加
 $ vim .bash_profile
