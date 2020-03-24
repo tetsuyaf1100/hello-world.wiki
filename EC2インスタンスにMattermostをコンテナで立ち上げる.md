@@ -1,6 +1,6 @@
-### 条件
-docker
-docker-compose
+### 前提条件
+docker  
+docker-compose  
 
 ### Mattermost
 mattermost
