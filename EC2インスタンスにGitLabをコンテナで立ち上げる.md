@@ -4,8 +4,10 @@ docker-compose
 
 ### Quick Start
 ```
-wget https://raw.githubusercontent.com/sameersbn/docker-gitlab/master/docker-compose.yml
-docker-compose up -d
+$ cd
+$ mkdir gitlab && cd $_
+$ wget https://raw.githubusercontent.com/sameersbn/docker-gitlab/master/docker-compose.yml
+$ docker-compose up -d
 ```
 
 ### ref
