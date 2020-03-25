@@ -10,6 +10,11 @@ docker run --name mattermost-preview -d --publish 8065:8065 --add-host dockerhos
 
 mattermost-preview docker-compose.ymlの場合
 ```
+mkdir mattermost
+cd $_
+vim docker-compose.yml
+
+cat docker-compose.yml
 version: "2"
 
 services:
@@ -26,6 +31,8 @@ services:
       - ./mattermost-data:/mm/mattermost/mattermost-data
     ports:
       - "8065:8065"
+
+docker-compose up -d
 ```
 
 
