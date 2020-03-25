@@ -1,6 +1,12 @@
 ### 前提条件
 docker  
 docker-compose  
+git
+
+### git 
+```
+sudo yum install git -y
+```
 
 ### Mattermost
 mattermost
