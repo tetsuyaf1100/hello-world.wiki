@@ -66,5 +66,34 @@ done
 
 ```
 
+### docker pool 監視サンプル
+vim /etc/cron.daily/alert_docker_pool.sh
+```
+#!/bin/bash
 
+LOGFILE="/var/log/lvs.log"
+LIMIT_DOCKER_POOL="80"
+lvs=$(lvs)
+lvs_data=$(echo "$lvs" | awk 'NR==2')
+date=$(date '+%Y%m%d')
+
+echo "$date $lvs_data" >> $LOGFILE
+status=$(echo "$(lvs | awk '/docker-pool/ { print $5}') <= $LIMIT_DOCKER_POOL" | bc)
+
+if [ $status -eq 1 ]; then
+  # echo "ok"
+  exit 0
+fi
+
+export MAILRC=~/.mail.rc
+to=""
+subject="[ENV][ALERT][$(hostname)] Warning of docker-pool resource"
+
+cat <<EOF | mailx -n -s "$subject" "$to"
+$lvs
+EOF
+
+exit 1
+```
+chmod 744 /etc/cron.daily/alert_docker_pool_full.sh
 
