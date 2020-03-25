@@ -1,3 +1,4 @@
+### monitoring-scriptsのインストールと設定
 
 install package
 ```
@@ -37,4 +38,7 @@ crontab
 */5 * * * * ~/monitoring-scripts/aws-scripts-mon/mon-put-instance-data.pl --mem-used-incl-cache-buff --mem-util --disk-space-util --disk-path=/ --from-cron
 ```
 
+### Cloud Watchの設定
+Cloud Watchコンソール instance-id から検索すると、Linuxシステムが追加されている。  
+Linuxシステムを選択し、グラフ・アラーム等を追加すれば、EC2インスタンスのディスク容量監視ができるようになる。  
 
