@@ -1,3 +1,6 @@
+### tips
+[[Linux確認コマンド]]
+
 ### awsで、Mattermost, GitLab, Jenkinsを構築
 
 [[EC2インスタンスでdockerとdocker-composeを使えるようにする]]  
