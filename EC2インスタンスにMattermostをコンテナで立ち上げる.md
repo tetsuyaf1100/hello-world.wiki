@@ -1,22 +1,6 @@
 ### 前提条件
 docker  
 docker-compose  
-git
-
-### git 
-```
-sudo yum install git -y
-```
-
-### Mattermost
-mattermost
-```
-git clone https://github.com/mattermost/mattermost-docker.git
-cd mattermost-docker
-git pull
-docker-compose build
-docker-compose up -d
-```
 
 ### Mattermost-preview
 mattermost-preview dockerの場合
