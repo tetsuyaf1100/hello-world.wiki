@@ -1,6 +1,6 @@
 ### tips
-[[Linux確認コマンド]]
-[[aws確認コマンド]]
+[[Linux確認コマンド]]  
+[[aws確認コマンド]]  
 
 ### awsで、Mattermost, GitLab, Jenkinsを構築
 
