@@ -67,7 +67,6 @@ done
 ```
 
 ### docker pool 監視サンプル
-vim /etc/cron.daily/alert_docker_pool.sh
 ```
 #!/bin/bash
 
@@ -95,5 +94,5 @@ EOF
 
 exit 1
 ```
-chmod 744 /etc/cron.daily/alert_docker_pool_full.sh
+
 
