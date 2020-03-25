@@ -53,3 +53,28 @@ $ docker-compose exec -u root jenkins bash
 $ docker-compose stop && docker-compose start
 ```
 
+
+
+### 参考
+
+---
+
+* JENKINS_HOMEの構成  
+https://wiki.jenkins.io/display/JA/Administering+Jenkins
+```
+JENKINS_HOME
+ +- config.xml     (Jenkinsの設定ファイル)
+ +- *.xml          (他のシステム全体に関係する設定ファイル)
+ +- fingerprints   (ファイルの指紋を保存)
+ +- plugins        (プラグイン)
+ +- jobs
+     +- [JOBNAME]      (各ジョブ毎のサブディレクトリ)
+         +- config.xml     (ジョブ設定ファイル)
+         +- workspace      (バージョン管理システム用のワークディレクトリ)
+         +- latest         (成功した最新のビルドへのシンボリックリンク)
+         +- builds
+             +- [BUILD_ID]     (各ビルド毎)
+                 +- build.xml      (ビルド結果のサマリー)
+                 +- log            (ログファイル)
+                 +- changelog.xml  (変更履歴)
+```
