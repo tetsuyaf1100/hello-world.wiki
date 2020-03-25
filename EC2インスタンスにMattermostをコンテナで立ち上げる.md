@@ -2,13 +2,12 @@
 docker  
 docker-compose  
 
-### Mattermost-preview
-mattermost-preview dockerの場合
+### mattermost-preview dockerの場合
 ```
 docker run --name mattermost-preview -d --publish 8065:8065 --add-host dockerhost:127.0.0.1 mattermost/mattermost-preview
 ```
 
-mattermost-preview docker-compose.ymlの場合
+### mattermost-preview docker-compose.ymlの場合
 ```
 mkdir mattermost && cd $_
 
