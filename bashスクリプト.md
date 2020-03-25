@@ -1,6 +1,13 @@
+### tmux サンプル
 
+```
+#!/bin/bash
+tmux split-window -v -p 30
+tmux split-window -h -p 66
+tmux split-window -h -p 50
+```
 
-rpm build サンプル
+### rpm build サンプル
 ```
 #!/bin/bash +x
 
@@ -18,7 +25,7 @@ done
 ```
 
 
-wheel build サンプル
+### wheel build サンプル
 ```
 #!/bin/bash
 
