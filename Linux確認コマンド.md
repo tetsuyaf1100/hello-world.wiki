@@ -20,6 +20,11 @@ wget google.com
 timedatectl | grep -i 'time zone:'
 ```
 
+* ip address
+```
+ip a
+```
+
 * default gateway
 ```
 route -n
