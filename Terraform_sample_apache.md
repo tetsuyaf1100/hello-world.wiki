@@ -1,8 +1,3 @@
-bash
-```
-export TF_VAR_public_key=`cat ~/auth.pub`
-```
-
 main.tf
 ```
 resource "aws_security_group" "example_ec2"{
@@ -31,18 +26,11 @@ resource "aws_security_group" "example_ec2"{
   }
 }
 
-variable "public_key" {}
-resource "aws_key_pair" "auth" {
-  key_name = "auth"
-  public_key = "${var.public_key}"
-}
-
-
 resource "aws_instance" "example" {
   ami = "ami-0c3fd0f5d33134a76"
   instance_type = "t3.micro"
   vpc_security_group_ids = [aws_security_group.example_ec2.id]
-  key_name = "${aws_key_pair.auth.id}"
+  key_name = "aws5"
 
   user_data = <<EOF
   #!/bin/bash
