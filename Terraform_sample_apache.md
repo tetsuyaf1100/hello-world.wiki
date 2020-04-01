@@ -1,3 +1,8 @@
+bash
+```
+export TF_VAR_public_key=`cat ~/auth.pub`
+```
+
 main.tf
 ```
 resource "aws_security_group" "example_ec2"{
@@ -26,9 +31,10 @@ resource "aws_security_group" "example_ec2"{
   }
 }
 
+variable "public_key" {}
 resource "aws_key_pair" "auth" {
   key_name = "auth"
-  public_key = "ssh-rsa xxxxxxxxxxxxxxx"
+  public_key = "${var.public_key}"
 }
 
 
