@@ -2,6 +2,7 @@
 [[Linux確認コマンド]]  
 [[bashスクリプト]]  
 [[aws確認コマンド]]  
+[[秘密鍵]]  
 
 ### awsで、Mattermost, GitLab, Jenkinsを構築
 
