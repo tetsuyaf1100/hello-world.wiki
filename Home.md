@@ -1,9 +1,9 @@
-### tips
+### Linux tips
 [[Linux確認コマンド]]  
 [[bashスクリプト]]  
 [[aws確認コマンド]]  
 [[秘密鍵]]  
-
+[[ストレージ追加]]
 ### Terraform
 [[Terraform_sample_apache]]  
 [[Terraform_sample_apache_docker]]  
