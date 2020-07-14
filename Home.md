@@ -6,8 +6,8 @@
 [[bashスクリプト]]  
 [[aws確認コマンド]]  
 [[秘密鍵]]  
-[[ストレージ追加]]
-
+[[ストレージ追加]]  
+[[vim8.2_インストール]]
 
 ### Terraform
 [[Terraform_sample_apache]]  
