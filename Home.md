@@ -1,5 +1,6 @@
 ### docker
-[[elasticsearchとkibanaをコンテナで立ち上げる]]
+[[elasticsearchとkibanaをコンテナで立ち上げる]]  
+[[splunkをコンテナで立ち上げる]]  
 
 ### Linux tips
 [[Linux確認コマンド]]  
