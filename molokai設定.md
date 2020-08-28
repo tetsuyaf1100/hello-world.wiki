@@ -1,10 +1,9 @@
-
+* get mokokai.vim
 ```
-$ mkdir -p ~/.vim/colors
 $ cd ~/.vim
 $ git clone https://github.com/tomasr/molokai
 
-$ mv molokai/colors/molokai.vim ~/.vim/colors/
+$ cp -r molokai/colors/molokai.vim .
 ```
 
 * ~/.vimrc
