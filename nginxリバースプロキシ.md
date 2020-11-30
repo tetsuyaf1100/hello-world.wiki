@@ -47,9 +47,11 @@ server {
     ssl_certificate_key /etc/nginx/ssl/server.key;
     client_max_body_size 500m;
     location / {
-        proxy_pass          http://192.168.0.1:5601/;
+        proxy_pass          http://192.168.0.1:80/;
         proxy_set_header X-Forwarded-Server $host;
-        proxy_redirect      default;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header Host $http_host;
+        proxy_redirect      off;
     }
 }
 ```
