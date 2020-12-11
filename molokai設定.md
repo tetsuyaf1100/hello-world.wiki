@@ -13,7 +13,7 @@ colorscheme molokai
 set t_Co=256
 ```
 
-* ~/.vimrc(sample)
+* ~/.vimrc  (sample)
 ```
 set fenc=utf-8
 set nobackup
