@@ -5,6 +5,33 @@
 sudo amazon-linux-extras install nginx1
 ```
 
+* selfcert  
+```
+cd
+openssl genrsa 2048 > server.key
+openssl req -new -key server.key > server.csr
+openssl x509 -days 365 -req -signkey server.key < server.csr > server.crt
+sudo mv server.* /etc/nginx/conf.d/
+cd /etc/nginx/conf.d
+sudo chown root:root server.*
+```
+
+* setting nginx  
+```
+vim /etc/nginx/conf.d/ssl_redirect.conf
+
+
+server {
+    listen       443 ssl;
+    server_name  localhost;
+    ssl_certificate      /etc/nginx/conf.d/server.crt;
+    ssl_certificate_key  /etc/nginx/conf.d/server.key;
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+    }
+}
+```
+
 
 
 
