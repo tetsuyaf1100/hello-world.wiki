@@ -1,5 +1,17 @@
-# 20201229
+# 20210101
 
+* install nginx to ec2 instance  
+```
+sudo amazon-linux-extras install nginx1
+```
+
+
+
+
+
+
+
+# 20201229
 
 EC2インスタンス作成  
 
