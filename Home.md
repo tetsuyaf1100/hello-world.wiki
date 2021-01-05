@@ -1,3 +1,7 @@
+### postgresql
+[[postgresqlインストール]]  
+
+
 ### nginx
 [[nginxリバースプロキシ]]
 ### docker
