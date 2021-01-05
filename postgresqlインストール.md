@@ -24,7 +24,7 @@ local   all             all                                     trust
 ```
 #listen_addresses = 'localhost'          # what IP address(es) to listen on;
 ↓
-listen_addresses = '*'          # what IP address(es) to listen on;
+listen_addresses = '*'                   # what IP address(es) to listen on;
 ```
 
 
@@ -34,7 +34,7 @@ listen_addresses = '*'          # what IP address(es) to listen on;
 host    all             all             127.0.0.1/32            ident
 ↓
 # IPv4 local connections:
-host    all             all             0.0.0.0/0            trust
+host    all             all             0.0.0.0/0               trust
 ```
 
 
