@@ -4,9 +4,11 @@
 
 ### nginx
 [[nginxリバースプロキシ]]
+
 ### docker
 [[elasticsearchとkibanaをコンテナで立ち上げる]]  
 [[splunkをコンテナで立ち上げる]]  
+[[dockerクライアントproxy設定]]
 
 ### Linux tips
 [[Linux確認コマンド]]  
