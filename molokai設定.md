@@ -2,8 +2,12 @@
 ```
 $ mkdir -p ~/.vim/colors; cd ~/.vim
 $ git clone https://github.com/tomasr/molokai
-
 $ cp -r molokai/colors/molokai.vim ./colors/
+
+
+mkdir -p ~/.vim/colors; cd ~/.vim; \
+git clone https://github.com/tomasr/molokai; \
+cp -r molokai/colors/molokai.vim ./colors/
 ```
 
 * ~/.vimrc
