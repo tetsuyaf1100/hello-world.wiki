@@ -18,6 +18,7 @@
 [[ストレージ追加]]  
 [[vim8.2_インストール]]  
 [[evalコマンド]]  
+[[expectコマンド]]
 
 ### Terraform
 [[Terraform_sample_apache]]  
