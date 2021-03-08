@@ -4,6 +4,8 @@
 ```
 #!/usr/bin/expect
 
+log_file ./expect.log
+
 set USER_NAME "user"
 set SREVER_NAME "server_ame"
 set PW "password"
