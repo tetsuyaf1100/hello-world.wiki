@@ -1,3 +1,23 @@
+### Yes/No サンプル
+```
+#!/bin/bash
+
+function confirm () {
+echo -n "よろしいですか？ [Y/n]: "
+read ANS
+case $ANS in
+  [Yy]* )
+    :
+    ;;
+  * )
+    exit 1
+    ;;
+esac
+}
+confirm
+```
+
+
 
 ### tmux サンプル
 
