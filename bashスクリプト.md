@@ -1,3 +1,34 @@
+### Trap サンプル
+
+* main.sh  
+```
+#!/bin/bash
+set -eu
+set -o pipefail
+set -o errtrace
+file_name=$BASH_SOURCE
+trap 'echo "Error--> File: ${file_name}. Line: ${LINENO}. Command: ${BASH_COMMAND}. Exit code: $?"' ERR
+
+. ./sub.sh
+sub
+```
+
+* sub.sh  
+```
+#!/bin/bash
+set -eu
+set -o pipefail
+set -o errtrace
+file_name=$BASH_SOURCE
+trap 'echo "Error--> File: ${file_name}. Line: ${LINENO}. Command: ${BASH_COMMAND}. Exit code: $?"' ERR
+
+function sub () {
+  false
+}
+```
+
+
+
 ### Yes/No サンプル
 ```
 #!/bin/bash
