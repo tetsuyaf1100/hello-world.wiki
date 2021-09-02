@@ -1,3 +1,6 @@
+### awk
+[[出現単語数カウント]]  
+
 ### postgresql
 [[postgresqlインストール]]  
 
