@@ -6,8 +6,8 @@
 
 
 ### nginx
-[[nginxリバースプロキシ]]
-[[nginxリバースプロキシ_tcp-udp]]
+[[nginxリバースプロキシ]]  
+[[nginxリバースプロキシ_tcp-udp]]  
 
 ### docker
 [[elasticsearchとkibanaをコンテナで立ち上げる]]  
