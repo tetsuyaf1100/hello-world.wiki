@@ -3,6 +3,7 @@
 
 ### postgresql
 [[postgresqlインストール]]  
+[[postgresqlユーザ追加権限追加]]  
 
 
 ### nginx
