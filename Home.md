@@ -1,3 +1,7 @@
+### bi
+[[bi_yellowfin]]  
+[[bi_metabase]]
+
 ### awk
 [[出現単語数カウント]]  
 
