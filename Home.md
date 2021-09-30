@@ -2,6 +2,7 @@
 [[bi_yellowfin]]  
 [[bi_metabase]]  
 [[bi_tableau]]  
+[[bi_kibana]]  
 
 ### awk
 [[出現単語数カウント]]  
