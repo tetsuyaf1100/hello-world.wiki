@@ -1,3 +1,7 @@
+### mysql
+[[mysqlインストール]]
+
+
 ### bi
 [[bi_yellowfin]]  
 [[bi_metabase]]  
