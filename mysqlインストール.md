@@ -1,3 +1,5 @@
+wip
+
 ### mysqlインストール
 公式
 https://dev.mysql.com/doc/refman/5.6/ja/linux-installation-yum-repo.html
