@@ -1,3 +1,6 @@
+### sqlite3最新化
+[[sqlite3最新化]]  
+
 ### mariadb
 [[mariadbインストール]]  
 
