@@ -1,5 +1,5 @@
-### mysql
-[[mysqlインストール]]
+### mariadb
+[[mariadbインストール]]  
 
 
 ### bi
