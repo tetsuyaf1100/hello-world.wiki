@@ -45,7 +45,7 @@ python manage.py 0:8000
 ALLOWED_HOSTS = ['*']
 ```
 
-### django postgres
+### django postgresにDB変更
 djangoのDBをpostgresに変更する場合、以下エラーがでる　　
 ```
 django.core.exceptions.ImproperlyConfigured: Error loading psycopg2 module: No module named 'psycopg2'
@@ -53,4 +53,20 @@ django.core.exceptions.ImproperlyConfigured: Error loading psycopg2 module: No m
 対応　　
 ```
 pip install psycopg2-binary
+```
+
+### .pgpass設定
+```
+cd
+touch .pgpass
+chmod 600 .pgpass
+
+
+
+vim .pgpass
+#hostname:port:database:username:password
+localhost:5432:postgres:postgres:postgres
+
+
+
 ```
