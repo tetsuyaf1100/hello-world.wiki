@@ -53,4 +53,8 @@ nmap <Esc><Esc> :nohlsearch<CR><Esc>
 syntax on
 colorscheme molokai
 set t_Co=256
+
+autocmd FileType python setl autoindent
+autocmd FileType python setl smartindent cinwords=if,elif,else,for,while,try,except,finally,def,class
+autocmd FileType python setl tabstop=8 expandtab shiftwidth=4 softtabstop=4
 ```
