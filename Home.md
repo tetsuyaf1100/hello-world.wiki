@@ -1,5 +1,5 @@
 ### python
-[[【Python】1年分の日付出力]]
+[[【Python】1年分の日付出力]]  
 [[django]]  
 
 ### sqlite3最新化
