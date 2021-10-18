@@ -21,7 +21,7 @@
 ### postgresql
 [[postgresqlインストール]]  
 [[postgresqlユーザ追加権限追加]]  
-[[postgres_surrogate_key]]  
+[[postgres_sql]]  
 
 
 ### nginx
