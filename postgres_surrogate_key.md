@@ -31,19 +31,22 @@ myapp=# select * from sample;
 ```
 myapp=# insert into sample (name)values('aaa');
 INSERT 0 1
+myapp=# insert into sample (name)values('bbb');
+INSERT 0 1
 ```
 
 * table 
 ```
+myapp=# select * from sample_surrogate_key_seq ;
+ last_value | log_cnt | is_called
+------------+---------+-----------
+          2 |      32 | t
+(1 row)
+
 myapp=# select * from sample;
  surrogate_key | name |          modified_at
 ---------------+------+-------------------------------
              1 | aaa  | 2021-10-18 07:30:49.877977+00
-(1 row)
-
-myapp=# select * from sample_surrogate_key_seq ;
- last_value | log_cnt | is_called
-------------+---------+-----------
-          1 |      32 | t
-(1 row)
+             2 | bbb  | 2021-10-18 07:40:47.966525+00
+(2 rows)
 ```
