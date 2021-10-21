@@ -34,7 +34,8 @@
 [[splunkをコンテナで立ち上げる]]  
 [[dockerクライアントproxy設定]]  
 [[nginxコンテナでwebdav環境構築]]  
-[[mariadbをdocker-composeで構築]]
+[[mariadbをdocker-composeで構築]]  
+[[docker_postgres]]  
 
 ### Linux tips
 [[Linux確認コマンド]]  
