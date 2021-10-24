@@ -54,7 +54,7 @@
 [[Terraform_sample_apache_docker]]  
 
 ### aws
-[vpc_subnet_ec2作成]
+[[vpc_subnet_ec2作成]]
 
 ### awsで、Mattermost, GitLab, Jenkinsを構築
 [[EC2インスタンスでdockerとdocker-composeを使えるようにする]]  
