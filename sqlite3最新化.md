@@ -53,6 +53,8 @@ django.core.exceptions.ImproperlyConfigured: Error loading psycopg2 module: No m
 対応　　
 ```
 pip install psycopg2-binary
+
+python -m pip install psycopg2-binary==2.8.6
 ```
 
 ### .pgpass設定
