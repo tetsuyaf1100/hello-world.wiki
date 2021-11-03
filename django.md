@@ -62,6 +62,22 @@ python manage.py runserver 0:8000
 curl localhost:8000/polls/
 ```
 
+### DB設定
+* vim mysite/settings.py  
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'mydatabase',
+        'USER': 'mydatabaseuser',
+        'PASSWORD': 'mypassword',
+        'HOST': '127.0.0.1',
+        'PORT': '5432',
+    }
+}
+```
+
+
 ### TemplateView の使用
 
 * template用意  
