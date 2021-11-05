@@ -1,7 +1,7 @@
 ### python
 [[【Python】1年分の日付出力]]  
 [[django]]  
-[[sphinx]]
+[[sphinx]]  
 [[djangoでchartjs]]  
 
 ### sqlite3最新化
