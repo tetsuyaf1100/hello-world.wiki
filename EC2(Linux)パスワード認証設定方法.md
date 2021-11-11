@@ -1,5 +1,3 @@
-# EC2(Linux)パスワード認証設定方法  
-
 * ユーザ作成・パスワード設定  
 ```
 useradd testuser
