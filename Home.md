@@ -25,6 +25,7 @@
 [[postgresqlユーザ追加権限追加]]  
 [[postgres_surrogate_key]]  
 [[postgres_sql]]  
+[[postgresql_slope]]  
 
 
 ### nginx
