@@ -55,7 +55,8 @@
 [[Terraform_sample_apache_docker]]  
 
 ### aws
-[[vpc_subnet_ec2作成]]
+[[vpc_subnet_ec2作成]]  
+[[EC2(Linux)パスワード認証設定方法]]  
 
 ### awsで、Mattermost, GitLab, Jenkinsを構築
 [[EC2インスタンスでdockerとdocker-composeを使えるようにする]]  
