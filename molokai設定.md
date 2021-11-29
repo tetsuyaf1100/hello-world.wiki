@@ -17,6 +17,17 @@ colorscheme molokai
 set t_Co=256
 ```
 
+
+* .giticnore  
+```
+*.log
+*.pyc
+__pycache__
+db-volumes/
+db.sqlite3
+staticfiles
+```
+
 * ~/.vimrc  (sample)
 ```
 set fenc=utf-8
