@@ -22,6 +22,11 @@ ssh -L 4848:localhost:4848 ec2-user@xxx.xxx.xxx.xxx
 
 http://localhost:4848
 ```
+* path  
+```
+vim ~/.bashrc
+export PATH=$PATH:/opt/glassfish5/bin
+```
 
 * sample  
 ```
@@ -30,4 +35,6 @@ wget https://javaee.github.io/glassfish/downloads/quickstart/hello.war
 bin/asadmin deploy hello.war
 
 http://xxx.xxx.xxx.xxx:8080/hello
+
+
 ```
