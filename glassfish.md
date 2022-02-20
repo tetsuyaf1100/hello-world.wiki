@@ -1,5 +1,4 @@
 ### glassfish
-
 * install  
 ```
 sudo su
@@ -17,7 +16,7 @@ vim glassfish5/glassfish/config/asenv.conf
 
 glassfish5/bin/asadmin start-domain
 ```
-* access console. 
+* access console  
 ```
 ssh -L 4848:localhost:4848 ec2-user@xxx.xxx.xxx.xxx
 
