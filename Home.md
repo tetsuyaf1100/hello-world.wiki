@@ -53,6 +53,7 @@
 [[evalコマンド]]  
 [[expectコマンド]]  
 [[ssh設定ファイル]]  
+[[-bash: __git_ps1: command not found]]  
 
 ### Terraform
 [[Terraform_sample_apache]]  
