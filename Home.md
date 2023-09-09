@@ -44,6 +44,7 @@
 [[docker_postgres]]  
 
 ### Linux tips
+[[rocky]]
 [[Linux確認コマンド]]  
 [[bashスクリプト]]  
 [[aws確認コマンド]]  
@@ -53,7 +54,7 @@
 [[evalコマンド]]  
 [[expectコマンド]]  
 [[ssh設定ファイル]]  
-[[-bash: __git_ps1: command not found]]  
+
 
 ### Terraform
 [[Terraform_sample_apache]]  
