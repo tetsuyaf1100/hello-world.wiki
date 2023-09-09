@@ -44,7 +44,7 @@
 [[docker_postgres]]  
 
 ### Linux tips
-[[rocky]]
+[[rocky]]  
 [[Linux確認コマンド]]  
 [[bashスクリプト]]  
 [[aws確認コマンド]]  
