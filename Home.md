@@ -1,8 +1,6 @@
-### rockyOS9
-[[rockyOS9]]  
-
 ### glassfish
 [[glassfish]]  
+[[glassfish4_rockyos9]]  
 
 ### python
 [[【Python】1年分の日付出力]]  
