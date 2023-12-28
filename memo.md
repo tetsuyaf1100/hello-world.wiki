@@ -66,6 +66,10 @@ chmod 700 /etc/letsencrypt/letsencrypt-renew.sh
 crontab -e
 0 3 * * * /etc/letsencrypt/letsencrypt-renew.sh
 
+
 systemctl start httpd
 systemctl enable httpd
 ```
+
+* terraform  
+[terraform_1.6.5_windows_386.zip](https://github.com/tetsuyaf1100/hello-world/files/13782255/terraform_1.6.5_windows_386.zip)
