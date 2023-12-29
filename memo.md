@@ -74,3 +74,9 @@ systemctl enable httpd
 * terraform  
 [terraform_1.6.5_windows_386.zip](https://github.com/tetsuyaf1100/hello-world/files/13782255/terraform_1.6.5_windows_386.zip)
 
+### terrafrom
+terraformコマンドは本来同じフォルダ階層内にあるtfファイルでしか読み込めないが、パス指定して実行するとほかの場所にあるtfファイルに対して実行できるようになった。
+
+特定の場所のみ実行したい場合、-chdirオプション
+
+
