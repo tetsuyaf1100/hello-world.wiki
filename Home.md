@@ -1,3 +1,6 @@
+### DynamoDB
+[[dynamodb]]
+
 ### glassfish
 [[glassfish]]  
 [[glassfish4_rockyos9]]  
